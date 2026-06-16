@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python.exe -c \"import docx; print\\('ok'\\)\")",
+      "Bash(.venv/Scripts/python.exe .claude/skills/analisar-flagrante/scripts/gerar_docx.py \"relatorios/.tmp_1501032-07.2026.8.26.0599.json\" \"relatorios/1501032-07.2026.8.26.0599.docx\")",
+      "Bash(.venv/Scripts/python.exe .claude/skills/analisar-flagrante/scripts/gerar_docx.py \"relatorios/.tmp_1501040-81.2026.8.26.0599.json\" \"relatorios/1501040-81.2026.8.26.0599.docx\")",
+      "Bash(.venv/Scripts/python.exe .claude/skills/analisar-flagrante/scripts/gerar_docx.py \"relatorios/.tmp_1501043-36.2026.8.26.0599.json\" \"relatorios/1501043-36.2026.8.26.0599.docx\")",
+      "Bash(.venv/Scripts/python.exe .claude/skills/analisar-flagrante/scripts/gerar_docx.py \"relatorios/.tmp_1501032-07.2026.8.26.0599.json\" \"relatorios/1501032-07.2026.8.26.0599.docx\" && \\\\ *)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\jepim\\Desktop\\projetos\\custodia\\relatorios"
+    ]
+  }
+}
